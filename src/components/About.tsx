@@ -3,35 +3,35 @@ import { SITE } from '../site'
 const roles = [
   {
     n: '01',
-    title: 'Software / ML Intern',
-    org: 'Insource Software · Hyderabad',
-    period: 'Jan–Feb 2023 & Jun–Aug 2023',
+    title: 'Cloud Computing Intern',
+    org: 'Netscore Technologies',
+    period: 'Jun 2025 – Jul 2025',
     blurb:
-      'Shipped RPA bots and Django dashboards for hospital clients; sprint-based delivery with stakeholder feedback loops.',
+      'Worked on NetSuite ERP sales-order workflows, cloud provisioning support, and IAM-oriented security controls for enterprise SaaS operations.',
   },
   {
     n: '02',
-    title: 'Healthcare systems builder',
-    org: 'HIMS & HRMS',
-    period: 'Deployments & integrations',
+    title: 'Data Engineering Intern',
+    org: 'Insource Software Private Limited',
+    period: 'Dec 2025 – Jan 2026',
     blurb:
-      'Deployed HIMS and HRMS suites; extended scheduling, payroll, and REST APIs so finance and ops teams could move faster.',
+      'Contributed to ETL pipeline workflows, schema validation, and analytics reliability across structured transactional and event-driven datasets.',
   },
   {
     n: '03',
-    title: 'Data & ML practitioner',
-    org: 'Analytics + credit risk',
-    period: 'Django · scikit-learn',
+    title: 'Community & Leadership',
+    org: 'Mahindra University',
+    period: '2025 – 2027',
     blurb:
-      'Doctor revenue dashboards with interactive charts; credit-default models (SVM, logistic regression, decision trees); ongoing classic-ML practice on open datasets.',
+      'Head of Kalakriti Cultural Club, Secretary for IEEE Women in Engineering, and Student Ambassador initiatives across campus and outreach programs.',
   },
   {
     n: '04',
-    title: 'CS undergrad',
+    title: 'CS Undergrad + AI Builder',
     org: SITE.university,
     period: `B.Tech CS · Class of ${SITE.gradYear}`,
     blurb:
-      'Pushing into LLMs, SLMs, and NLP while architecting the full-stack cloud systems that make them usable in production.',
+      'Focused on machine learning, cybersecurity, and full-stack systems while building practical ML + security projects with production-minded architecture.',
   },
 ] as const
 
@@ -47,28 +47,27 @@ export function About() {
         </span>
 
         <h2 className="mt-8 font-display text-4xl font-black leading-none tracking-tight text-ink md:text-6xl lg:text-7xl">
-          <span className="block">Builder.</span>
-          <span className="mt-2 block">Investor.</span>
-          <span className="mt-2 block">Engineer.</span>
+          <span className="block">Engineer.</span>
+          <span className="mt-2 block">Researcher.</span>
+          <span className="mt-2 block">Leader.</span>
         </h2>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="space-y-6 font-mono text-sm leading-relaxed text-ink/70 md:text-base">
             <p>
               I am {SITE.legalName} — a computer-science undergraduate at {SITE.university}{' '}
-              who prefers shipping working software over polishing slides. My experience spans
-              automation, analytics dashboards, and machine-learning models for healthcare and
-              finance, mostly in Python, Django, and AWS-shaped environments.
+              with a strong base in machine learning, cybersecurity, and full-stack development.
+              I enjoy building intelligent and scalable systems that solve real-world problems.
             </p>
             <p>
-              At Insource Software I built UiPath bots and web surfaces that cut manual work in
-              insurance pre-authorization and claims, and I collaborated in code reviews and
-              iterative sprints to tighten features with real users in the loop.
+              Through internships at Netscore Technologies and Insource Software, I worked on
+              cloud workflows, ETL pipelines, infrastructure support, and secure data operations
+              while collaborating closely with engineering teams.
             </p>
             <p>
-              I care about large-scale ML on the cloud, language-AI systems, and the product
-              craft that turns models into dependable tools — SEO, ads, and security basics sit
-              in my peripheral toolkit when go-to-market matters too.
+              I am currently deepening hands-on expertise in applied AI, network security, and
+              full-stack product engineering, while leading student communities and technical
+              initiatives at Mahindra University.
             </p>
           </div>
 

@@ -1,9 +1,9 @@
 import { SITE } from '../site'
-import profilePhoto from '../photos/PHOTO-2026-04-20-21-14-46.jpg'
+import profilePhoto from '../photos/niki.png'
 
 const stats = [
   { value: '3rd', label: 'Year @ MU' },
-  { value: '6+', label: 'Systems Shipped' },
+  { value: '7.2', label: 'CGPA' },
 ] as const
 
 export function Hero() {
@@ -16,7 +16,7 @@ export function Hero() {
         className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none font-display text-[clamp(10rem,32vw,24rem)] font-black leading-none text-transparent [-webkit-text-stroke:2px_rgba(10,10,10,0.07)]"
         aria-hidden
       >
-        AM
+        NK
       </div>
 
       <div className="relative z-10 mx-auto max-w-6xl pr-36 md:pr-56 lg:pr-72">
@@ -24,7 +24,7 @@ export function Hero() {
           <div className="h-28 w-28 overflow-hidden rounded-full border-3 border-ink bg-brutal-yellow shadow-brutal md:h-52 md:w-52 lg:h-64 lg:w-64">
             <img
               src={profilePhoto}
-              alt="Aditya Madhava"
+              alt="Nikhilaa Kanagala"
               className="h-full w-full object-cover object-center"
             />
           </div>

@@ -1,33 +1,33 @@
 const projects = [
   {
-    title: 'Hospital Insurance RPA',
-    stack: 'UiPath',
-    desc: 'Bots that automate pre-authorization and claims workflows, replacing repetitive manual data entry for insurance ops.',
+    title: 'BigOff — Competitive Coding Platform',
+    stack: 'Django · Next.js · WebSockets',
+    desc: 'Built a real-time coding battle platform with matchmaking, battle rooms, spectator mode, and sandboxed code execution.',
   },
   {
-    title: 'HIMS & HRMS Dev-Ops',
-    stack: 'Deploy · Integrate',
-    desc: 'Deployed hospital information and HRMS suites on client infrastructure so clinical and admin teams could go live faster.',
+    title: 'AI Vulnerability Assessment Assistant',
+    stack: 'Python · TensorFlow · Docker',
+    desc: 'Developed ML-based vulnerability prioritization with scanner APIs, attack-path graph modeling, and NLP report generation.',
   },
   {
-    title: 'Doctor Revenue Dashboard',
-    stack: 'Django · Charts',
-    desc: 'Django web app surfacing doctor-wise revenue with interactive charts for hospital finance stakeholders.',
+    title: 'Fake News Propagation Analyzer',
+    stack: 'Scikit-learn · NLTK · Gephi',
+    desc: 'Built a classifier with 99.77% accuracy, simulated network spread with cascade models, and analyzed influencer nodes.',
   },
   {
-    title: 'HIMS & HRMS Enhancements',
-    stack: 'REST APIs · Modules',
-    desc: 'Appointment scheduling and payroll modules inside Insource’s healthcare suite, plus integration-facing APIs.',
+    title: 'AI Music Recommendation System',
+    stack: 'Python · K-Means · Neural Networks',
+    desc: 'Designed personalized recommendations using user clustering and behavior-driven neural models for improved relevance.',
   },
   {
-    title: 'Credit-Default Prediction',
-    stack: 'scikit-learn',
-    desc: 'SVM, logistic regression, and decision-tree models to flag high-risk borrowers and estimate default exposure.',
+    title: 'Hybrid Predictive Maintenance',
+    stack: 'XGBoost · Pandas · Scikit-learn',
+    desc: 'Engineered a NASA CMAPSS pipeline for RUL prediction with clustering, regression, and risk-scoring for proactive maintenance.',
   },
   {
-    title: 'ML Practice Portfolio',
-    stack: 'Classic ML · Datasets',
-    desc: 'Re-implemented foundational algorithms on open datasets to keep fundamentals sharp alongside coursework.',
+    title: 'Network Security Toolkit Labs',
+    stack: 'Wireshark · Nmap · Burp Suite',
+    desc: 'Hands-on security labs focused on traffic analysis, reconnaissance, vulnerability mapping, and secure system diagnostics.',
   },
 ] as const
 
@@ -42,7 +42,7 @@ export function Projects() {
           02 — Selected work
         </span>
         <h2 className="mt-8 max-w-3xl font-display text-4xl font-black tracking-tight text-ink md:text-5xl">
-          Projects that shipped under real constraints.
+          Projects built across AI, security, and full-stack engineering.
         </h2>
 
         <ul className="mt-12 grid gap-6 md:grid-cols-2">

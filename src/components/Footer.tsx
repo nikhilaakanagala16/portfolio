@@ -15,7 +15,7 @@ export function Footer() {
             })
           }}
         >
-          AM.
+          NK.
         </a>
 
         <div className="flex flex-wrap gap-3 md:justify-end">

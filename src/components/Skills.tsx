@@ -4,22 +4,22 @@ const tabs = [
   {
     id: 'code',
     label: 'Programming',
-    body: 'C · Python · HTML / CSS — strong fundamentals for systems work, scripting, and product surfaces.',
+    body: 'Python · C · MATLAB · JavaScript · Bash — core programming toolkit for ML systems, scripting, and full-stack development.',
   },
   {
     id: 'ml',
     label: 'ML & Data',
-    body: 'Django · scikit-learn · Pandas · NumPy · matplotlib · TensorFlow · PyTorch — from dashboards to classical models and deep-learning practice.',
+    body: 'Scikit-learn · TensorFlow · Pandas · NumPy · Matplotlib · XGBoost · NetworkX · Gephi — from classical ML to graph-based intelligence.',
   },
   {
     id: 'cloud',
-    label: 'Cloud & DevOps',
-    body: 'AWS · Azure · Git · Linux — comfortable shipping and operating software in cloud-shaped environments.',
+    label: 'Web & Platforms',
+    body: 'Django · Next.js · Docker — full-stack and deployment-oriented tools for building scalable, production-ready applications.',
   },
   {
     id: 'more',
-    label: 'Automation + more',
-    body: 'UiPath RPA for insurance claim flows · SEO fundamentals · Google Ads · cybersecurity basics — context beyond pure code paths.',
+    label: 'Cybersecurity',
+    body: 'Wireshark · Nmap · Metasploit · Burp Suite · Information Security and Risk Management fundamentals.',
   },
 ] as const
 

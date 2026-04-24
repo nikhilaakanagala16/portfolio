@@ -24,7 +24,7 @@ export function Navbar() {
             scrollToId('hero')
           }}
         >
-          AM.
+          NK.
         </a>
         <ul className="flex flex-wrap items-center gap-3">
           {navItems.map((item) => (
